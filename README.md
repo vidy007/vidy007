@@ -1,5 +1,5 @@
 ![me!!!](logo.gif)
-## Hi, i'm vidy, a.k.a. ваеди
+## Hi, i'm [vaiedy]
 ```
 Currently a NSTU student.
 Designer, photographer and *slightly* a coder.
