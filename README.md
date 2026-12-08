@@ -1,7 +1,7 @@
 > [!WARNING]
 > I am about to nuke this profile soon. I won't delete it, but instead will transfer all my repositories to Codeberg.
 > 
-> This profile basically will become a "redirect" to cb, so old github links sent from me back in 2024 should work. Anyways please don't ping me anywhere here.
+> This profile basically will become a "redirect" to cb, so old github links I might've send back in 2024 should work. Anyways please don't ping me anywhere here.
 
 
 ![me!!!](logo.gif)
