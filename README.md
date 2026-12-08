@@ -1,5 +1,12 @@
+> [!WARNING]
+> I am about to nuke this profile soon. I won't delete it, but instead will transfer all my repositories to Codeberg.
+> 
+> This profile basically will become a "redirect" to cb, so old github links sent from me back in 2024 should work. Anyways please don't ping me anywhere here.
+
+
 ![me!!!](logo.gif)
-## Hi, i'm [vaiedy]
+
+## Hi, i'm `[vaiedy]`
 ```
 Currently a NSTU student.
 Designer, photographer and *slightly* a coder.
@@ -18,5 +25,5 @@ and Neovim for typing colorful monospaced letters on dark bg :3
 
 ### My socials:
 ```
-t.me/vidy007 // yotube.com/vidy007 // discord:@vidy
+t.me/vidy007 // discord:{lost access}
 ```
